@@ -3,6 +3,12 @@
 name = "orivionagency"
 compatibility_date = "2026-11-27"
 
+# Dominio propio (zona orivionagency.com en este Cloudflare)
+routes = [
+  { pattern = "orivionagency.com", custom_domain = true },
+  { pattern = "www.orivionagency.com", custom_domain = true },
+]
+
 [assets]
 directory = "."
 html_handling = "auto-trailing-slash"
