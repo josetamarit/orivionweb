@@ -1,0 +1,9 @@
+# Web de Orivion en Cloudflare Workers (assets estáticos, sin build).
+#   Deploy: npx wrangler deploy
+name = "orivionagency"
+compatibility_date = "2026-11-27"
+
+[assets]
+directory = "."
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
